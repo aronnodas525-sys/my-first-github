@@ -2,6 +2,7 @@
 git init
 
 git add .
+# every time you commit
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/aronnodas525-sys/my-first-github.git
